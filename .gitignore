@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local Datasets & Raw Images (do not track clinical/raw dataset folders in Git)
+data/
+datasets/
+raw_data/
+MELANOMA*/
+NEV_Images*/
+*.tif
+*.tiff
+*.bmp
+
+# Outputs & temporary artifacts
+outputs/
+*.csv
+*.xlsx
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
